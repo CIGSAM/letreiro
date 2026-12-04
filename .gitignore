@@ -1,0 +1,6 @@
+__pycache__/
+*.ass
+*.mp4
+*.mov
+.env
+APLICACAO.md

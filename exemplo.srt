@@ -1,0 +1,7 @@
+1
+00:00:00,200 --> 00:00:02,600
+Olha como fazer legenda animada
+
+2
+00:00:02,700 --> 00:00:05,800
+direto do terminal, sem abrir editor de vídeo
